@@ -1,7 +1,7 @@
 {
-  "id": "obsidian-theme-studio",
+  "id": "theme-studio",
   "name": "Theme Studio",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAppVersion": "1.5.0",
   "description": "Live runtime CSS/color inspector and comprehensive Homme Made & Solarized theme customizer for Obsidian.",
   "author": "Homme Made Studios",

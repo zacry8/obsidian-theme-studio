@@ -8,4 +8,4 @@ In BRAT settings, choose **Add beta plugin** and enter **zacry8/obsidian-theme-s
 
 ## Install manually
 
-Download main.js, styles.css, and manifest.json from the [latest release](https://github.com/zacry8/obsidian-theme-studio/releases/latest). Place them in your vault under `.obsidian/plugins/obsidian-theme-studio/`, reload Obsidian, and enable Theme Studio.
+Download main.js, styles.css, and manifest.json from the [latest release](https://github.com/zacry8/obsidian-theme-studio/releases/latest). Place them in your vault under `.obsidian/plugins/theme-studio/`, reload Obsidian, and enable Theme Studio.

@@ -1,9 +1,9 @@
 {
   "id": "theme-studio",
   "name": "Theme Studio",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minAppVersion": "1.5.0",
-  "description": "Live runtime CSS/color inspector and comprehensive Homme Made & Solarized theme customizer for Obsidian.",
+  "description": "Visual theme editor, color picker, live CSS variable inspector, and Homme Made & Solarized palette customizer.",
   "author": "Homme Made Studios",
   "authorUrl": "https://hommemade.xyz",
   "isDesktopOnly": false
